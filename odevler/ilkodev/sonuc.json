@@ -1,0 +1,38 @@
+{
+    "birlesim": {
+        "sonuc": [
+            10,
+            20,
+            30,
+            40,
+            50,
+            70,
+            80,
+            90
+        ],
+        "sure_mikrosaniye": 12.01
+    },
+    "kesisim": {
+        "sonuc": [
+            10,
+            30
+        ],
+        "sure_mikrosaniye": 5.72
+    },
+    "Fark_A_B": {
+        "sonuc": [
+            20,
+            40,
+            50
+        ],
+        "sure_mikrosaniye": 6.59
+    },
+    "Fark_B_A": {
+        "sonuc": [
+            70,
+            80,
+            90
+        ],
+        "sure_mikrosaniye": 3.14
+    }
+}
