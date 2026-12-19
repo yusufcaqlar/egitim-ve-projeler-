@@ -1,0 +1,9 @@
+{
+  "kitaplar": [
+    {"isbn": "9789750718533", "ad": "Suç ve Ceza", "yazar": "Fyodor Dostoyevski", "adet": 3},
+    {"isbn": "9789750719387", "ad": "Sefiller", "yazar": "Victor Hugo", "adet": 2},
+    {"isbn": "9789750738609", "ad": "Tutunamayanlar", "yazar": "Oğuz Atay", "adet": 4},
+    {"isbn": "9789753638029", "ad": "İnce Memed", "yazar": "Yaşar Kemal", "adet": 1}
+  ],
+  "oduncler": []
+}

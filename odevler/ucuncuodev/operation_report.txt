@@ -1,0 +1,5 @@
+Paragrafta 123 adet kelime ve 10 adet cumle bulunmaktadir
+En çok bulunan kelime aynı'dir ve tekrar sayisi 7'dir.
+Ortalama kelime uzunluğu 5.90'dir
+Analiz 0.001321 sn sürmüştür
+3 kelime degistirildi. Sure: 0.000135 sn

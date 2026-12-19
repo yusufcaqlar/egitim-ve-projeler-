@@ -10,14 +10,14 @@
             80,
             90
         ],
-        "sure_mikrosaniye": 12.01
+        "sure_mikrosaniye": 13.84
     },
     "kesisim": {
         "sonuc": [
             10,
             30
         ],
-        "sure_mikrosaniye": 5.72
+        "sure_mikrosaniye": 6.59
     },
     "Fark_A_B": {
         "sonuc": [
@@ -25,7 +25,7 @@
             40,
             50
         ],
-        "sure_mikrosaniye": 6.59
+        "sure_mikrosaniye": 6.25
     },
     "Fark_B_A": {
         "sonuc": [
@@ -33,6 +33,6 @@
             80,
             90
         ],
-        "sure_mikrosaniye": 3.14
+        "sure_mikrosaniye": 2.98
     }
 }
