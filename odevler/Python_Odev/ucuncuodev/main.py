@@ -6,7 +6,7 @@ from collections import Counter
 def enSikKelime(listeci):
     temiz = [k.strip(string.punctuation).lower() for k in listeci]
     temiz = [k for k in temiz if k] # Boş karakterleri atar ("") karakteri False döner İf False dönerse döngüden çıkılır
-    kelimem, adet = Counter(temiz).most_common(1)[0]
+    kelimem, adet = Counter(temiz).most_common(2)[1]
     return kelimem, adet
     
 def ortKelime(metin): 
@@ -42,6 +42,7 @@ def kelimeDegisme(liste, kelime, yeniKelime):
     return yeniListe, degisen
 
 def dosyaOkuma(dosyaAdi):
+
     try:
         with open(dosyaAdi, "r+", encoding="utf-8") as f: 
             veri = f.read()

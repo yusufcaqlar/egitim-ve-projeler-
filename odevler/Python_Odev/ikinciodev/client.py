@@ -8,6 +8,7 @@ from PyQt5.QtWidgets import (
     QTableWidgetItem, QTabWidget, QVBoxLayout, QWidget,
 )
 
+
 SUNUCU_ADRESI = "tcp://localhost:5555"
 ZAMAN_ASIMI_MS = 3000
 
@@ -21,8 +22,8 @@ class SunucuIstemcisi:
         self._baglan()
 
     def _baglan(self):
-        if self.socket is not None:
-            self.socket.close(linger=0)
+        if self.socket is not None: #!!
+            self.socket.close(linger=0) 
         self.socket = self.context.socket(zmq.REQ)
         self.socket.setsockopt(zmq.RCVTIMEO, ZAMAN_ASIMI_MS)
         self.socket.setsockopt(zmq.SNDTIMEO, ZAMAN_ASIMI_MS)
@@ -49,7 +50,7 @@ class KitapTablosu(QTableWidget):
         self.horizontalHeader().setSectionResizeMode(QHeaderView.Stretch)
 
     def doldur(self, kitaplar):
-        self.setRowCount(len(kitaplar))
+        self.setRowCount(len(kitaplar)) #!!
         for satir, k in enumerate(kitaplar):
             degerler = [k["isbn"], k["ad"], k["yazar"], str(k["adet"])]
             for sutun, deger in enumerate(degerler):
@@ -91,6 +92,11 @@ class AnaPencere(QMainWindow):
         self.arama_kutusu.setPlaceholderText("Kitap adı veya yazar ara...")
         self.arama_kutusu.returnPressed.connect(self.ara)
         ara_btn = QPushButton("Ara")
+
+        mesaj = QPushButton("Toplam Kitap Sayisi")
+        mesaj.clicked.connect(self.toplamkitap)
+        ust.addWidget(mesaj)
+
         ara_btn.clicked.connect(self.ara)
         tumu_btn = QPushButton("Tümünü Listele")
         tumu_btn.clicked.connect(self.listele)

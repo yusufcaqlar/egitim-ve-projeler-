@@ -2,8 +2,6 @@ import time
 import json
 
 
-
-
 def oku(dosyaAdi):
     with open(dosyaAdi, "r+", encoding="utf-8") as dosya: 
         # veri = dosya.read()
@@ -22,7 +20,8 @@ def islemler(A, B):
         "birlesim": lambda a, b: a | b, #Küme birleşim işareti
         "kesisim" : lambda a, b: a & b, #Küme kesişim işareti
         "Fark_A_B": lambda a, b: a - b,
-        "Fark_B_A": lambda a, b: b - a,
+        "Fark_B_A": lambda a, b: b - a,   
+        "birlestirme" : lambda a, b: (a | b) | (a & b),
     }
 
     sonuclar = {}

@@ -10,14 +10,14 @@
             80,
             90
         ],
-        "sure_mikrosaniye": 13.84
+        "sure_mikrosaniye": 10.42
     },
     "kesisim": {
         "sonuc": [
             10,
             30
         ],
-        "sure_mikrosaniye": 6.59
+        "sure_mikrosaniye": 6.18
     },
     "Fark_A_B": {
         "sonuc": [
@@ -25,7 +25,7 @@
             40,
             50
         ],
-        "sure_mikrosaniye": 6.25
+        "sure_mikrosaniye": 6.72
     },
     "Fark_B_A": {
         "sonuc": [
@@ -33,6 +33,19 @@
             80,
             90
         ],
-        "sure_mikrosaniye": 2.98
+        "sure_mikrosaniye": 3.21
+    },
+    "birlestirme": {
+        "sonuc": [
+            10,
+            20,
+            30,
+            40,
+            50,
+            70,
+            80,
+            90
+        ],
+        "sure_mikrosaniye": 11.78
     }
 }

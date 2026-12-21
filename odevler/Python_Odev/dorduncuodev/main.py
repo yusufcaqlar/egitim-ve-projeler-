@@ -2,16 +2,16 @@ import time
 
 BUYUK = "ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ"
 KUCUK = "abcçdefgğhıijklmnoöprsştuüvyz"
+SAYI = "12345"
 
 def atbash_tablosu():
     tablo = {}
-    for alfabe in (BUYUK, KUCUK):
-        for harf,karsilik in zip(alfabe, reversed(alfabe)):
+    for alf in (BUYUK, KUCUK):
+        for harf,karsilik in zip(alf, reversed(alf)):
             tablo[harf] = karsilik
     return tablo
 
 TABLO = atbash_tablosu()
-
 
 def atbash(metin):
     return "".join(TABLO.get(k,k) for k in metin)
